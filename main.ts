@@ -6,7 +6,7 @@ const OUTPUT_PATH = "/output/entry.txt";
 // One short text from Grandpa: a formal notice to the family group chat,
 // delivered with warmth, dignity, and a nap that outranks everyone.
 const GRANDPA_LINE =
-  "Dear family, I have muted the group chat for eight hours. This is not anger. This is my nap, and it has seniority. — Grandpa";
+  "Dear family, I have muted the group chat after lunch. This is not anger. This is my nap, and it has seniority over all of you. — Grandpa";
 
 function main(): void {
   try {
